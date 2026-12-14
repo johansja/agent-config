@@ -47,7 +47,7 @@ and stop.
 
 On proceed: run the deepen pass (`deepen` skill) on the settled task before
 implementing. When implementation lands — run the simplify pass and
-/fix-hard-violations, then open the MR the way the repo's AGENTS.md says.
+/fix-hard-violations where installed, then open the MR the way the repo's AGENTS.md says.
 ```
 
 CLAIM/VERDICT parts:

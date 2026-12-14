@@ -114,7 +114,7 @@ They cover session lifecycle; the blocked-state seam belongs to `notify-*`.
 
 ## Commands (shared)
 
-Slash-command templates (markdown with YAML frontmatter). Compatible with pi (`prompts/`), opencode (`commands/`), and Claude Code (`commands/`). Each lives in `commands/<name>.md` and is symlinked into `~/.pi/agent/prompts/`, `~/.config/opencode/commands/`, and `~/.claude/commands/`.
+Slash-command templates (markdown with YAML frontmatter). Compatible with pi (`prompts/`), opencode (`commands/`), and Claude Code (`commands/`). Each lives in `commands/<name>.md` and is symlinked into `~/.pi/agent/prompts/`, `~/.config/opencode/commands/`, and `~/.claude/commands/` — except `fix-hard-violations`, which Claude Code skips: it applies the four-axis repo `code-review`, which Claude Code doesn't load (see § Skills (shared)).
 
 Commands are how this repo encodes a **workflow**: a recurring cross-session intent-sequence (e.g. work-on-ticket, review-MR) distilled into one invocable template that composes skills and subagents. Encode rails, not synthesis: actions, mutations, and never-rules are spelled out; reasoning is left open.
 
@@ -129,7 +129,12 @@ Skills in `skills/` are repo-owned; `codebase-design` is a modified fork of
 additionally holds vendored third-party skill directories not versioned here.
 Claude Code reads only `~/.claude/skills/` (no native `~/.agents/skills/`
 support — [anthropics/claude-code#66352](https://github.com/anthropics/claude-code/issues/66352)),
-so every skill — repo-owned and vendored — also needs a symlink there.
+so every skill — repo-owned and vendored — also needs a symlink there, except
+the ones the `mattpocock-skills` plugin also ships: `code-review`,
+`codebase-design`, `diagnosing-bugs`, `domain-modeling`, `grilling`,
+`research` and `writing-for-agents`. Claude Code uses the plugin's versions
+(enabled in `~/.claude/settings.json` and by team repos), which teammates
+share; a personal symlink would list each of these twice.
 Hermes reads `~/.agents/skills/` through `skills.external_dirs`
 (`hermes config set skills.external_dirs '["~/.agents/skills"]'`), so a new skill
 needs no Hermes-side step. Editing through those symlinks needs a one-line local patch

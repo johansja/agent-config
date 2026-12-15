@@ -30,8 +30,6 @@ Only what a fresh session cannot infer: boundaries that must hold, and taste tha
 
 **Commits follow the repo's convention**, Conventional Commits by default.
 
-**T3 Code:** a launchable work item — ticket, MR/PR, markdown file, ad-hoc task — goes through `/work`, never a hand-rolled `t3_thread_launch`.
-
 ## On demand
 
 - **Before an implementation is called done:** the deletion pass in `simplify`.

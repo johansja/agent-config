@@ -40,8 +40,8 @@ a pi/opencode/Claude Code project.
   gating, and the orchestration instructions. Overwritten on T3 updates;
   never patched from this repo — product gaps go to the T3 feedback list.
 - **Repo-owned T3 surface** — this repo's artifacts that invoke T3 tools:
-  `commands/work.md`, skills, global rules. The only durably changeable side
-  of the integration.
+  the `t3-pr-watch` skill. The only durably changeable side of the
+  integration.
 
 ### Deletion pass (simplify skill ↔ grilling ↔ global rules)
 
@@ -64,7 +64,7 @@ a pi/opencode/Claude Code project.
   grilling skill; also re-run at `/gitlab-review` (surfaced) and `/ship`
   (gating).
 
-### Deepen pass (deepen skill ↔ /work lifecycle)
+### Deepen pass (deepen skill ↔ grilling)
 
 - **Deepen pass** — the `deepen` skill's procedure, run after a grill
   verdict of **proceed** and before implementation: rewrite the settled
@@ -72,8 +72,8 @@ a pi/opencode/Claude Code project.
   doesn't ask, the rawest material they'd start from, the methods and tools
   they'd use, and the outside judge that proves the result right. Raises
   the level of execution, never the scope of the deliverable; what-to-build
-  changes go back through grilling. Bookends the `/work` lifecycle against
-  the deletion pass.
+  changes go back through grilling. Sits between grilling's proceed verdict
+  and the deletion pass.
 
 ### Session naming actors
 

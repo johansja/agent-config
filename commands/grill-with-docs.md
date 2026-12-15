@@ -1,5 +1,5 @@
 ---
-description: Run a grilling session that also updates CONTEXT.md and proposes ADRs inline
+description: Run a grilling session that also updates GLOSSARY.md and proposes ADRs inline
 argument-hint: "[<plan, decision, or ticket>]"
 ---
 

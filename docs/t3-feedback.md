@@ -1,7 +1,7 @@
 # T3 Code product feedback (from pi)
 
 Product asks for T3 Code itself, arising from running pi as a T3 Code
-runtime. The repo-owned side of the seam is defined in `CONTEXT.md`
+runtime. The repo-owned side of the seam is defined in `GLOSSARY.md`
 ("T3 integration seam"); these are the items that cannot be fixed from this
 repo.
 
@@ -30,4 +30,4 @@ upstream hooks.
 ---
 
 Session-name divergence between pi and T3's sidebar is tracked in
-`CONTEXT.md` ("T3 Code titles vs pi session names") — not restated here.
+`GLOSSARY.md` ("T3 Code titles vs pi session names") — not restated here.

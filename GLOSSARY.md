@@ -1,4 +1,4 @@
-# Context — agent-config
+# Glossary — agent-config
 
 This repo is the source-of-truth for pi, opencode, and Claude Code agent
 artifacts, deployed by symlinking into each agent's config dir. It is not itself

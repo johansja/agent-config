@@ -114,7 +114,7 @@ They cover session lifecycle; the blocked-state seam belongs to `notify-*`.
 
 ## Commands (shared)
 
-Slash-command templates (markdown with YAML frontmatter). Compatible with pi (`prompts/`), opencode (`commands/`), and Claude Code (`commands/`). Each lives in `commands/<name>.md` and is symlinked into `~/.pi/agent/prompts/`, `~/.config/opencode/commands/`, and `~/.claude/commands/` — except `fix-hard-violations`, which Claude Code skips: it applies the four-axis repo `code-review`, which Claude Code doesn't load (see § Skills (shared)).
+Slash-command templates (markdown with YAML frontmatter). Compatible with pi (`prompts/`), opencode (`commands/`), and Claude Code (`commands/`). Each lives in `commands/<name>.md` and is symlinked into `~/.pi/agent/prompts/`, `~/.config/opencode/commands/`, and `~/.claude/commands/` — except these, which Claude Code skips: `fix-hard-violations` applies the four-axis repo `code-review`, which Claude Code doesn't load (see § Skills (shared)); `grill-with-docs`, `handoff`, `improve-codebase-architecture` and `wait-what` are also shipped by the `mattpocock-skills` plugin, and Claude Code uses the plugin's unmodified versions so it matches teammates.
 
 Commands are how this repo encodes a **workflow**: a recurring cross-session intent-sequence (e.g. work-on-ticket, review-MR) distilled into one invocable template that composes skills and subagents. Encode rails, not synthesis: actions, mutations, and never-rules are spelled out; reasoning is left open.
 
